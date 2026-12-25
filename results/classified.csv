@@ -1,0 +1,98 @@
+id,period,text,topic,sentiment,manual,urgent,request
+B001,Jan,I can unlock the app with my fingerprint again. Works perfectly.,Access,Positive,0,0,0
+B002,Jan,I can't sign in when the code arrives a minute late.,Access,Negative,0,0,0
+B003,Jan,Login keeps failing after the latest update.,Access,Negative,0,0,0
+B004,Jan,Password reset takes three screens. Could you shorten it?,Access,Neutral,0,0,1
+B005,Jan,I love the new login screen.,Access,Positive,0,0,0
+B006,Jan,My verification code never arrives on time.,Access,Negative,0,0,0
+B007,Jan,Bank transfer went through instantly on a Sunday.,Payments,Positive,0,0,0
+B008,Jan,A scheduled payment disappeared and I got no notice.,Payments,Negative,0,0,0
+B009,Jan,Please add the ability to cancel a transfer before it goes out.,Payments,Neutral,0,0,1
+B010,Jan,My rent payment failed on Friday.,Payments,Negative,0,0,0
+B011,Jan,The transfer confirmation was clear and helpful.,Payments,Positive,0,0,0
+B012,Jan,A transfer is still pending after a day.,Payments,Negative,0,0,0
+B013,Jan,How can I freeze my debit card?,Cards,Neutral,0,0,0
+B014,Jan,The new card arrived early. Great service.,Cards,Positive,0,0,0
+B015,Jan,Card declined twice at the dairy.,Cards,Negative,1,1,0
+B016,Jan,Someone used my card without permission.,Cards,Negative,1,1,0
+B017,Jan,Why was there an extra fee on my statement?,Fees,Neutral,0,0,0
+B018,Jan,A fee appeared twice. Very frustrating.,Fees,Negative,1,1,0
+B019,Jan,The new fees page is easy to read.,Fees,Positive,0,0,0
+B020,Jan,Support answered my question quickly.,Support,Positive,0,0,0
+B021,Jan,The agent closed the chat without a reply.,Support,Negative,0,0,0
+B022,Jan,I have been waiting for a callback since Monday.,Support,Negative,0,0,0
+B023,Jan,Please add weekend hours to the help desk.,Support,Neutral,0,0,1
+B024,Jan,Push notifications are reliable now.,Alerts,Positive,0,0,0
+B025,Jan,The alert arrived a day late.,Alerts,Negative,0,0,0
+B026,Jan,How do I change the notification sound?,Alerts,Neutral,0,0,0
+B027,Jan,It is not working.,Review,Negative,1,0,0
+B028,Jan,A suspicious transfer showed up this morning.,Payments,Negative,1,1,0
+B029,Feb,I had to reset my password every morning this week.,Access,Neutral,0,0,0
+B030,Feb,Face ID is faster now. Excellent update.,Access,Positive,0,0,0
+B031,Feb,The login screen is blank.,Access,Negative,0,0,0
+B032,Feb,I am locked out after one try.,Access,Negative,0,0,0
+B033,Feb,The payment spinner is stuck. Has my money gone?,Payments,Negative,0,0,0
+B034,Feb,The app sent my transfer twice.,Payments,Negative,1,1,0
+B035,Feb,My payee list is missing.,Payments,Negative,0,0,0
+B036,Feb,Payment status is unclear. Please show a reference.,Payments,Negative,0,0,1
+B037,Feb,Money transfer failed despite a good connection.,Payments,Negative,0,0,0
+B038,Feb,A bank transfer says pending even though the recipient was paid.,Payments,Negative,0,0,0
+B039,Feb,I would like a way to track my overseas transfer.,Payments,Neutral,0,0,1
+B040,Feb,The payment went through instantly.,Payments,Positive,0,0,0
+B041,Feb,The new payee search is much easier.,Payments,Positive,0,0,0
+B042,Feb,Could you add nicknames for saved payees?,Payments,Neutral,0,0,1
+B043,Feb,The card controls are not easy to find.,Cards,Negative,0,0,0
+B044,Feb,My card is missing and I cannot reach support.,Review,Negative,1,1,0
+B045,Feb,I found the card limit settings helpful.,Cards,Positive,0,0,0
+B046,Feb,My cash card was stolen.,Cards,Negative,1,1,0
+B047,Feb,The extra charge was not explained.,Fees,Negative,0,0,0
+B048,Feb,There is a duplicate fee on my overseas purchase.,Fees,Negative,1,1,0
+B049,Feb,Can you show the exchange fee before I pay?,Fees,Neutral,0,0,1
+B050,Feb,Support was polite but the issue is unresolved.,Support,Negative,1,0,0
+B051,Feb,The chat keeps disconnecting.,Support,Negative,0,0,0
+B052,Feb,The help desk fixed everything on the first call.,Support,Positive,0,0,0
+B053,Feb,I get no alerts for deposits.,Alerts,Negative,0,0,0
+B054,Feb,Transaction notifications arrive late.,Alerts,Negative,0,0,0
+B055,Feb,The new alert options are useful.,Alerts,Positive,0,0,0
+B056,Feb,I cannot tell whether it went through.,Review,Negative,1,0,0
+B057,Feb,My balance looks wrong this morning.,Review,Negative,1,0,0
+B058,Feb,The payment history is slow to open.,Payments,Negative,0,0,0
+B059,Mar,Login now works perfectly after reinstalling.,Access,Positive,0,0,0
+B060,Mar,The password screen freezes when I paste text.,Access,Negative,0,0,0
+B061,Mar,Face ID has stopped working again.,Access,Negative,0,0,0
+B062,Mar,Please allow a longer timeout on the login page.,Access,Neutral,0,0,1
+B063,Mar,My verification code expired before it arrived.,Access,Negative,0,0,0
+B064,Mar,Two identical payments are on my statement. One is a duplicate.,Payments,Negative,1,1,0
+B065,Mar,A transfer is stuck for a second day.,Payments,Negative,0,0,0
+B066,Mar,My rent payment is still pending. Please show an expected time.,Payments,Negative,0,0,1
+B067,Mar,My saved payees disappeared after an update.,Payments,Negative,0,0,0
+B068,Mar,A payment failed but my balance went down.,Payments,Negative,1,1,0
+B069,Mar,I cannot see which transfer was cancelled.,Payments,Negative,0,0,0
+B070,Mar,There was an error after I confirmed a payment.,Payments,Negative,0,0,0
+B071,Mar,I sent a transfer. The status is unclear.,Payments,Negative,0,0,0
+B072,Mar,I can't add a new payee.,Payments,Negative,0,0,0
+B073,Mar,The payment went out twice and I need help.,Payments,Negative,1,1,0
+B074,Mar,The transfer is slow this morning.,Payments,Negative,0,0,0
+B075,Mar,My automatic payment is missing.,Payments,Negative,0,0,0
+B076,Mar,Can you add a receipt for each transfer?,Payments,Neutral,0,0,1
+B077,Mar,I would like to share a payment reference.,Payments,Neutral,0,0,1
+B078,Mar,The payment receipt is easy to download.,Payments,Positive,0,0,0
+B079,Mar,An unauthorised payment appeared overnight.,Payments,Negative,1,1,0
+B080,Mar,My card works perfectly overseas.,Cards,Positive,0,0,0
+B081,Mar,My credit card was declined at checkout.,Cards,Negative,0,0,0
+B082,Mar,Please add a shortcut to freeze the card.,Cards,Neutral,0,0,1
+B083,Mar,My card was charged twice.,Cards,Negative,1,1,0
+B084,Mar,Exchange fees were clear on the summary page.,Fees,Positive,0,0,0
+B085,Mar,I was charged an unexpected fee.,Fees,Negative,0,0,0
+B086,Mar,The chat agent was helpful and patient.,Support,Positive,0,0,0
+B087,Mar,Support never replied to my query.,Support,Negative,0,0,0
+B088,Mar,The contact centre left me waiting for an hour.,Support,Negative,0,0,0
+B089,Mar,My alert is missing the merchant name.,Alerts,Negative,0,0,0
+B090,Mar,Please let me mute notifications during meetings.,Alerts,Neutral,0,0,1
+B091,Mar,Push alerts are fast and reliable.,Alerts,Positive,0,0,0
+B092,Mar,The app crashed on launch.,Review,Negative,1,0,0
+B093,Mar,The sign in screen is slow and the transfer button is missing.,Review,Negative,1,0,0
+B094,Mar,I did not authorise this card purchase.,Cards,Negative,1,1,0
+B095,Mar,A second transfer attempt produced a duplicate.,Payments,Negative,1,1,0
+B096,Mar,My notification said a payment failed but it arrived.,Review,Negative,1,0,0
+B097,Mar,The agent explained the process. Thank you.,Support,Positive,0,0,0

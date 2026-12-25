@@ -1,0 +1,13 @@
+DEFINE
+    MEASURE 'Study'[Messages] = SUM('Study'[reviews])
+    MEASURE 'Study'[Negative share] = DIVIDE(SUM('Study'[negative]), SUM('Study'[reviews]))
+    MEASURE 'Study'[Priority checks] = SUM('Study'[priority_review])
+    MEASURE 'Study'[Review queue] = SUM('Study'[needs_check])
+    MEASURE 'Study'[Request cues] = SUM('Study'[requests])
+EVALUATE
+SUMMARIZECOLUMNS('Study'[topic], 'Study'[period],
+    "Messages", [Messages],
+    "Negative share", [Negative share],
+    "Priority checks", [Priority checks],
+    "Review queue", [Review queue],
+    "Request cues", [Request cues])

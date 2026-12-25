@@ -1,0 +1,36 @@
+Access|Negative|I cannot sign in on my new phone.
+Access|Positive|The fingerprint option is excellent.
+Access|Neutral|Which devices support Face ID?
+Access|Negative|I get an error during password recovery.
+Access|Neutral|Where can I change my login name?
+Access|Positive|The new sign in flow is quick.
+Payments|Negative|An automatic payment failed at midnight.
+Payments|Positive|The transfer took seconds. Fantastic.
+Payments|Neutral|Can I use an existing payee for scheduled transfers?
+Payments|Negative|The transfer failed again at lunch.
+Payments|Neutral|How long does a pending transfer normally take?
+Payments|Positive|Payment tracking is helpful.
+Cards|Negative|My replacement card is late.
+Cards|Positive|The debit card controls are great.
+Cards|Neutral|Will my new card have the same number?
+Cards|Negative|My card would not work at the petrol station.
+Cards|Neutral|How can I change my spending limit?
+Cards|Positive|It was easy to lock my card.
+Fees|Negative|I found a duplicate charge this week.
+Fees|Positive|Thanks for the clear fee breakdown.
+Fees|Neutral|Where is the schedule of fees?
+Fees|Negative|The international fee is too high.
+Fees|Neutral|Is there a charge for this account?
+Fees|Positive|The fees are now easy to compare.
+Support|Negative|The support team has not replied.
+Support|Positive|The agent was very helpful today.
+Support|Neutral|What time does chat open?
+Support|Negative|I am waiting for the contact centre to answer.
+Support|Neutral|Do you have a phone number I can call?
+Support|Positive|Customer support fixed it quickly.
+Alerts|Negative|The latest alert is wrong.
+Alerts|Positive|Notifications are useful when I travel.
+Alerts|Neutral|Which alerts are optional?
+Alerts|Negative|I never get a notification for withdrawals.
+Alerts|Neutral|Is there a push notification for refunds?
+Alerts|Positive|The alerts are reliable even abroad.

@@ -1,0 +1,97 @@
+Jan|I can unlock the app with my fingerprint again. Works perfectly.
+Jan|I can't sign in when the code arrives a minute late.
+Jan|Login keeps failing after the latest update.
+Jan|Password reset takes three screens. Could you shorten it?
+Jan|I love the new login screen.
+Jan|My verification code never arrives on time.
+Jan|Bank transfer went through instantly on a Sunday.
+Jan|A scheduled payment disappeared and I got no notice.
+Jan|Please add the ability to cancel a transfer before it goes out.
+Jan|My rent payment failed on Friday.
+Jan|The transfer confirmation was clear and helpful.
+Jan|A transfer is still pending after a day.
+Jan|How can I freeze my debit card?
+Jan|The new card arrived early. Great service.
+Jan|Card declined twice at the dairy.
+Jan|Someone used my card without permission.
+Jan|Why was there an extra fee on my statement?
+Jan|A fee appeared twice. Very frustrating.
+Jan|The new fees page is easy to read.
+Jan|Support answered my question quickly.
+Jan|The agent closed the chat without a reply.
+Jan|I have been waiting for a callback since Monday.
+Jan|Please add weekend hours to the help desk.
+Jan|Push notifications are reliable now.
+Jan|The alert arrived a day late.
+Jan|How do I change the notification sound?
+Jan|It is not working.
+Jan|A suspicious transfer showed up this morning.
+Feb|I had to reset my password every morning this week.
+Feb|Face ID is faster now. Excellent update.
+Feb|The login screen is blank.
+Feb|I am locked out after one try.
+Feb|The payment spinner is stuck. Has my money gone?
+Feb|The app sent my transfer twice.
+Feb|My payee list is missing.
+Feb|Payment status is unclear. Please show a reference.
+Feb|Money transfer failed despite a good connection.
+Feb|A bank transfer says pending even though the recipient was paid.
+Feb|I would like a way to track my overseas transfer.
+Feb|The payment went through instantly.
+Feb|The new payee search is much easier.
+Feb|Could you add nicknames for saved payees?
+Feb|The card controls are not easy to find.
+Feb|My card is missing and I cannot reach support.
+Feb|I found the card limit settings helpful.
+Feb|My cash card was stolen.
+Feb|The extra charge was not explained.
+Feb|There is a duplicate fee on my overseas purchase.
+Feb|Can you show the exchange fee before I pay?
+Feb|Support was polite but the issue is unresolved.
+Feb|The chat keeps disconnecting.
+Feb|The help desk fixed everything on the first call.
+Feb|I get no alerts for deposits.
+Feb|Transaction notifications arrive late.
+Feb|The new alert options are useful.
+Feb|I cannot tell whether it went through.
+Feb|My balance looks wrong this morning.
+Feb|The payment history is slow to open.
+Mar|Login now works perfectly after reinstalling.
+Mar|The password screen freezes when I paste text.
+Mar|Face ID has stopped working again.
+Mar|Please allow a longer timeout on the login page.
+Mar|My verification code expired before it arrived.
+Mar|Two identical payments are on my statement. One is a duplicate.
+Mar|A transfer is stuck for a second day.
+Mar|My rent payment is still pending. Please show an expected time.
+Mar|My saved payees disappeared after an update.
+Mar|A payment failed but my balance went down.
+Mar|I cannot see which transfer was cancelled.
+Mar|There was an error after I confirmed a payment.
+Mar|I sent a transfer. The status is unclear.
+Mar|I can't add a new payee.
+Mar|The payment went out twice and I need help.
+Mar|The transfer is slow this morning.
+Mar|My automatic payment is missing.
+Mar|Can you add a receipt for each transfer?
+Mar|I would like to share a payment reference.
+Mar|The payment receipt is easy to download.
+Mar|An unauthorised payment appeared overnight.
+Mar|My card works perfectly overseas.
+Mar|My credit card was declined at checkout.
+Mar|Please add a shortcut to freeze the card.
+Mar|My card was charged twice.
+Mar|Exchange fees were clear on the summary page.
+Mar|I was charged an unexpected fee.
+Mar|The chat agent was helpful and patient.
+Mar|Support never replied to my query.
+Mar|The contact centre left me waiting for an hour.
+Mar|My alert is missing the merchant name.
+Mar|Please let me mute notifications during meetings.
+Mar|Push alerts are fast and reliable.
+Mar|The app crashed on launch.
+Mar|The sign in screen is slow and the transfer button is missing.
+Mar|I did not authorise this card purchase.
+Mar|A second transfer attempt produced a duplicate.
+Mar|My notification said a payment failed but it arrived.
+Mar|The agent explained the process. Thank you.

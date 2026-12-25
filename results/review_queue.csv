@@ -1,0 +1,23 @@
+id,period,text,topic,sentiment,manual,urgent,request
+B015,Jan,Card declined twice at the dairy.,Cards,Negative,1,1,0
+B016,Jan,Someone used my card without permission.,Cards,Negative,1,1,0
+B018,Jan,A fee appeared twice. Very frustrating.,Fees,Negative,1,1,0
+B028,Jan,A suspicious transfer showed up this morning.,Payments,Negative,1,1,0
+B034,Feb,The app sent my transfer twice.,Payments,Negative,1,1,0
+B044,Feb,My card is missing and I cannot reach support.,Review,Negative,1,1,0
+B046,Feb,My cash card was stolen.,Cards,Negative,1,1,0
+B048,Feb,There is a duplicate fee on my overseas purchase.,Fees,Negative,1,1,0
+B064,Mar,Two identical payments are on my statement. One is a duplicate.,Payments,Negative,1,1,0
+B068,Mar,A payment failed but my balance went down.,Payments,Negative,1,1,0
+B073,Mar,The payment went out twice and I need help.,Payments,Negative,1,1,0
+B079,Mar,An unauthorised payment appeared overnight.,Payments,Negative,1,1,0
+B083,Mar,My card was charged twice.,Cards,Negative,1,1,0
+B094,Mar,I did not authorise this card purchase.,Cards,Negative,1,1,0
+B095,Mar,A second transfer attempt produced a duplicate.,Payments,Negative,1,1,0
+B027,Jan,It is not working.,Review,Negative,1,0,0
+B050,Feb,Support was polite but the issue is unresolved.,Support,Negative,1,0,0
+B056,Feb,I cannot tell whether it went through.,Review,Negative,1,0,0
+B057,Feb,My balance looks wrong this morning.,Review,Negative,1,0,0
+B092,Mar,The app crashed on launch.,Review,Negative,1,0,0
+B093,Mar,The sign in screen is slow and the transfer button is missing.,Review,Negative,1,0,0
+B096,Mar,My notification said a payment failed but it arrived.,Review,Negative,1,0,0

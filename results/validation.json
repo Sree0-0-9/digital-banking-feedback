@@ -1,0 +1,12 @@
+{
+  "topic": {
+    "correct": 33,
+    "tested": 36,
+    "macroF1": 0.9545454545454546
+  },
+  "sentiment": {
+    "correct": 34,
+    "tested": 36,
+    "macroF1": 0.9453734671125975
+  }
+}

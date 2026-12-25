@@ -1,0 +1,50 @@
+{
+  "Access": [
+    "screen",
+    "login",
+    "code",
+    "working",
+    "verification"
+  ],
+  "Alerts": [
+    "late",
+    "alert",
+    "missing",
+    "day",
+    "arrived"
+  ],
+  "Cards": [
+    "card",
+    "declined",
+    "card declined",
+    "twice",
+    "purchase"
+  ],
+  "Fees": [
+    "fee",
+    "charged",
+    "appeared",
+    "purchase",
+    "duplicate"
+  ],
+  "Payments": [
+    "payment",
+    "transfer",
+    "pending",
+    "payee",
+    "duplicate"
+  ],
+  "Review": [
+    "working",
+    "went",
+    "app",
+    "missing",
+    "balance"
+  ],
+  "Support": [
+    "waiting",
+    "support",
+    "chat",
+    "keeps"
+  ]
+}
