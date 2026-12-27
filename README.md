@@ -32,6 +32,10 @@ The two monthly charts focus on payments. Read the number of negative messages a
 
 The [standalone Power BI report](PowerBI/Banking_Feedback.pbix) includes the data shown above. The script below rebuilds the simpler PBIP source project, not the standalone PBIX.
 
+## Data quality checks
+
+97 unique messages were checked against all 21 topic and month combinations. The 22 messages flagged for review matched the queue. Access and Alerts had complaints but no review flags.
+
 ## Reproduce locally
 
 Use Python 3.12 in a fresh virtual environment in this folder. The build needs no network once dependencies are installed.
